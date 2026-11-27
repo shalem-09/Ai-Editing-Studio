@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+**/__pycache__/
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/src-tauri/target/
+data/studio.db
+data/studio.db-shm
+data/studio.db-wal
+data/media/
+data/models/
+data/cache/
+data/temp/
+data/previews/

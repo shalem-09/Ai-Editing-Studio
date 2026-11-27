@@ -1,0 +1,7 @@
+# Optional local AI runtime; install into the existing project .venv.
+# Install the CUDA PyTorch wheel separately from the official PyTorch cu128 index.
+diffusers
+transformers
+accelerate
+safetensors
+huggingface_hub
